@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <title>Login - Paise Bachao Bank</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script defer src="{{ url_for('static', filename='script.js') }}"></script>
+</head>
+<body class="login-page">
+  <div class="login-box">
+    <h2>Account Login</h2>
+    {% if error %}
+      <div class="notice">{{ error }}</div>
+    {% endif %}
+    <form method="post">
+      <input name="username" placeholder="Full Name" required />
+      <input type="password" name="password" placeholder="Password" required />
+      <button type="submit">Login</button>
+    </form>
+    <p class="small">Username: <strong>Hari Om Narayan Upreti</strong> | Password: <strong>itic123</strong></p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome to Paise Bachao Bank</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script defer src="{{ url_for('static', filename='script.js') }}"></script>
+</head>
+<body class="welcome-page">
+  <div class="announcement">📢 Over 1 Lakh+ customers trust Paise Bachao Bank. 24×7 refund support. Call: 99911-22011</div>
+  <div class="floating"></div>
+  <div class="floating"></div>
+  <video autoplay muted loop playsinline id="bg-video">
+    <source src="{{ url_for('static', filename='bank-video.mp4') }}" type="video/mp4">
+  </video>
+  <div class="overlay">
+    <div class="card">
+      <img src="{{ url_for('static', filename='logo.png') }}" alt="Paise Bachao Bank Logo" class="logo-small">
+      <h1>Welcome to Paise Bachao Bank</h1>
+      <p>Paise Bachao Bank is committed to delivering innovative, customer-first banking that puts your needs front and center. With everything just one click away, you can transfer money, view details, submit documents, and manage your finances securely from anywhere.</p>
+      <p>We combine advanced security with seamless usability. Accidental transactions are covered by our 24×7 refund guarantee. Join over one lakh satisfied customers who trust Paise Bachao Bank for smart, digital banking.</p>
+      <div class="buttons">
+        <a class="btn" href="{{ url_for('home') }}">Explore</a>
+        <a class="btn" href="{{ url_for('login') }}">Login</a>
+      </div>
+      <p class="small">Fast. Secure. Always available.</p>
+    </div>
+  </div>
+</body>
+</html>
